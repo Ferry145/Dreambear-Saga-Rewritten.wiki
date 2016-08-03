@@ -1,5 +1,5 @@
 # **Wat is Dreambear Saga Rewritten?**
-Dreambear Saga Rewritten is een herschreven versie van het niet meer bestaande Dreambear en Dreambear Saga.
+Dreambear Saga Rewritten is de herschreven versie van het niet meer bestaande Dreambear en Dreambear Saga.
 
 # **Het ontstaan van Dreambear**
-Terug in 2009 heeft het nieuwe bedrijf Weber het spel Dreambear aangekondigd. Het spel werd positief ontvangen en het was niet al te veel later speelbaar op het niet meer bestaande sociale platform Hyves.
+Terug in 2009 heeft het bedrijf Weber zijn eerste grote spel Dreambear aangekondigd. Het spel werd positief ontvangen en het was in 2010 al speelbaar op Hyves. Het spel werd actief gespeeld door velen. Alleen heeft Weber iets minder dan 2 jaar later een contract aangegaan met Jaludo dat onder andere bekend is met de spelletjessite Speeleiland. Niet even later kwam het spel Dreambear Saga uit. Dit keer was het in Nederlands te spelen maar ook in andere talen zoals Duits en Engels. Alleen het spel werd enkel actief bezocht door Nederlanders en Duitsers. Door deze flop is 1 jaar later Weber met de regelmatige updates gestopt en het jaar daarna heeft Weber aangekondigd te stoppen met Dreambear Saga in maart 2014.
