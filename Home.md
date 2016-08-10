@@ -25,7 +25,7 @@ Dreambear heeft goede tijden gekend en wij geloven zelfs na al die jaren dat Dre
 * Keuze uit meerderen kledingstukken voor je beer
 
 # **Welke functies in de komende versie nog komt**
-* Chatvenster waarmee je doormiddel van <Enter> een bericht kunt intikken en kunt versturen naar andere spelers die online zijn
+* Chatvenster waarmee je een bericht kunt intikken door middel van de <Enter>-toets en kunt versturen naar andere spelers die online zijn
 
 # **Bekende problemen**
 * Serverproblemen waardoor je soms niet kunt inloggen en het wachtwoordbalk niet in beeld komt
