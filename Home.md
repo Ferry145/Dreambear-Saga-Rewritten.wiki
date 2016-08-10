@@ -1,9 +1,16 @@
+### **Inhoud**
+1. Wat is Dreambear Saga Rewritten?
+2. Waarom Dreambear Saga Rewritten?
+3. Momentele functies
+4. Welke functies nog komen
+5. Bekende problemen
+6. Instructies voor het installeren van Dreambear Saga Rewritten
+7. FAQ
+8. Disclaimer
+9. Met dank aan
+
 # **Wat is Dreambear Saga Rewritten?**
 Dreambear Saga Rewritten is de herschreven versie van het niet meer bestaande Dreambear en Dreambear Saga.
 
-# **Het ontstaan van Dreambear, Dreambear Saga en Dreambear Saga Rewritten**
-## **Dreambear**
-Terug in 2009 heeft het bedrijf Weber zijn eerste grote spel Dreambear aangekondigd. Het spel werd positief ontvangen en het was in 2010 al speelbaar op het inmiddels niet meer bestaande sociale platform, Hyves. Het spel werd actief gespeeld door velen.
-
-## **Dreambear Saga**
-Weber is iets minder dan 2 jaar later een contract aangegaan met Jaludo dat onder andere bekend is met de spelletjessite Speeleiland. Dit leidde tot een nieuwe versie van het spel dat onafhankelijk werd van het platform Hyves. Er kwam een nieuwe naam, Dreambear Saga. Het spel bevatte in het begin niet veel verbeteringen tegenover Dreambear dat nog voor een kleine periode online was. Dit keer was Dreambear Saga niet alleen in Nederlands te spelen maar ook in andere talen zoals Duits en Engels. Alleen werd het spel enkel door Nederlanders en Duitsers regelmatig bezocht. Het werd al snel duidelijk dat Dreambear Saga niet meer zou gaan worden wat het was op Hyves. Er waren maar een kleine groep spelers. Deze waren wel voortdurend actief. Door deze flop is Weber één jaar later met de maandelijkse updates gestopt en het jaar daarna heeft Weber aangekondigd te stoppen met Dreambear Saga in maart 2014.
+# **Waarom Dreambear Saga Rewritten?**
+Dreambear heeft goede tijden gekend en wij geloven zelfs na al die jaren dat Dreambear potentie heeft. Dreambear kent meerdere dingen waarvan hij zich kan scheiden van vergelijkbare online chat spellen op het internet. Zo is het het grootste spel (meer dan 20 handgetekende locaties), heeft het een goed uitgedacht verhaal en heeft het replay waarde.
