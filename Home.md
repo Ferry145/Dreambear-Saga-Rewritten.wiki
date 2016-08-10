@@ -39,4 +39,12 @@ Dreambear heeft goede tijden gekend en wij geloven zelfs na al die jaren dat Dre
 3. Je dient je download op te slaan op een plek waar je meestal je programma's opent, bijvoorbeeld op je bureaublad.
 4. Open het bestand en het spel start op (het kan tot 1 minuut duren voordat het spel op je computer in beeld komt)
 5. Als je stap 1 hebt gevolgd kun je inloggen met je account. Als je dit niet hebt gedaan kun je in het spel een account registreren.
-6. Na het inloggen kom je in het spel terecht. Veel plezier!
+6. Na het inloggen kom je in het spel terecht.
+7. Veel plezier met het ontdekken van het spel!
+
+# **FAQ**
+> Kan ik het spel in mijn browser spelen?
+Nee. Momenteel wordt er wel gewerkt aan browserondersteuning met het nieuwe HTML5 dat in de toekomst de vervanger wordt voor Adobe Flash Player.
+
+> Werkt het spel op een Mac?
+Nee. Helaas zijn we ook niet van plan om het spel voor Mac te ontwikkelen.
