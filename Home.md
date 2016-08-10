@@ -34,4 +34,9 @@ Dreambear heeft goede tijden gekend en wij geloven zelfs na al die jaren dat Dre
 * Je kunt buiten het speelveld lopen
 
 # **Instructies voor het installeren van Dreambear Saga Rewritten**
-* Creëer een account op de website van Game Maker server (ook mogelijk in het spel zelf alleen ligt de server daar vaker eruit)
+1. Creëer een account op de website van Game Maker (kan ook in het spel zelf maar dit raden wij af vanwege meerderen redenen).
+2. Zoek op onze GitHub naar het nieuwste .exe bestand dat we hebben vrijgegeven en download het bestand.
+3. Je dient je download op te slaan op een plek waar je meestal je programma's opent, bijvoorbeeld op je bureaublad.
+4. Open het bestand en het spel start op (het kan tot 1 minuut duren voordat het spel op je computer in beeld komt)
+5. Als je stap 1 hebt gevolgd kun je inloggen met je account. Als je dit niet hebt gedaan kun je in het spel een account registreren.
+6. Na het inloggen kom je in het spel terecht. Veel plezier!
