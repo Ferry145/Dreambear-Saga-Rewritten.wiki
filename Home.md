@@ -18,6 +18,7 @@ Dreambear heeft goede tijden gekend en wij geloven zelfs na al die jaren dat Dre
 # **Momentele functies**
 * Inloggen en een account registreren met een Game Maker Server account
 * Nieuwe login lay-out
+* Nieuwe in-game menu dat gemixt is met die van Dreambear en van Dreambear Saga
 * Zeppelinhaven bezoeken
 * Keuze uit meerderen kleuren voor je beer
 * Keuze uit meerderen kledingstukken voor je beer
