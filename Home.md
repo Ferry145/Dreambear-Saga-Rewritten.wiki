@@ -20,7 +20,7 @@ Dreambear heeft goede tijden gekend en wij geloven zelfs na al die jaren dat Dre
 * Nieuwe login lay-out
 * Nieuwe in-game menu dat gemixt is met die van Dreambear en van Dreambear Saga
 * Zeppelinhaven bezoeken
-* Je beer verplaatsen met je linkermuisknop
+* Je beer verplaatsen met de linkermuisknop
 * Keuze uit meerderen kleuren voor je beer
 * Keuze uit meerderen kledingstukken voor je beer
 
