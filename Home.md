@@ -5,9 +5,7 @@
 4. Welke functies in de komende versie nog komt
 5. Bekende problemen
 6. Instructies voor het installeren van Dreambear Saga Rewritten
-7. FAQ
-8. Disclaimer
-9. Met dank aan
+7. Disclaimer
 
 # **Wat is Dreambear Saga Rewritten?**
 Dreambear Saga Rewritten is de herschreven versie van het niet meer bestaande Dreambear en Dreambear Saga.
@@ -42,9 +40,5 @@ Dreambear heeft goede tijden gekend en wij geloven zelfs na al die jaren dat Dre
 6. Na het inloggen kom je in het spel terecht.
 7. Veel plezier met het ontdekken van het spel!
 
-# **FAQ**
-> Kan ik het spel in mijn browser spelen?
-Nee. Momenteel wordt er wel gewerkt aan browserondersteuning met het nieuwe HTML5 dat in de toekomst de vervanger wordt voor Adobe Flash Player.
-
-> Werkt het spel op een Mac?
-Nee. Helaas zijn we ook niet van plan om het spel voor Mac te ontwikkelen.
+# **Disclaimer**
+Dreambear Saga Rewritten is in geen enkele manier verbonden met de oorspronkelijke ontwikkelaars Jaludo en WeberSG.
