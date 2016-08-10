@@ -32,3 +32,6 @@ Dreambear heeft goede tijden gekend en wij geloven zelfs na al die jaren dat Dre
 * Chatberichten komen aan in alle gebieden
 * Het cirkel dat aantoont waar je naar toe loopt is nog niet goed uitgelijnd
 * Je kunt buiten het speelveld lopen
+
+# **Instructies voor het installeren van Dreambear Saga Rewritten**
+* Creëer een account op de website van Game Maker server (ook mogelijk in het spel zelf alleen ligt de server daar vaker eruit)
