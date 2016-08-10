@@ -2,7 +2,7 @@
 1. Wat is Dreambear Saga Rewritten?
 2. Waarom Dreambear Saga Rewritten?
 3. Momentele functies
-4. Welke functies nog komen
+4. Welke functies in de komende versie nog komt
 5. Bekende problemen
 6. Instructies voor het installeren van Dreambear Saga Rewritten
 7. FAQ
@@ -20,5 +20,15 @@ Dreambear heeft goede tijden gekend en wij geloven zelfs na al die jaren dat Dre
 * Nieuwe login lay-out
 * Nieuwe in-game menu dat gemixt is met die van Dreambear en van Dreambear Saga
 * Zeppelinhaven bezoeken
+* Je beer verplaatsen met je linkermuisknop
 * Keuze uit meerderen kleuren voor je beer
 * Keuze uit meerderen kledingstukken voor je beer
+
+# **Welke functies in de komende versie nog komt**
+* Chatvenster waarmee je doormiddel van <Enter> een bericht kunt intikken en kunt versturen naar andere spelers die online zijn
+
+# **Bekende problemen**
+* Serverproblemen waardoor je soms niet kunt inloggen en het wachtwoordbalk niet in beeld komt
+* Chatberichten komen aan in alle gebieden
+* Het cirkel dat aantoont waar je naar toe loopt is nog niet goed uitgelijnd
+* Je kunt buiten het speelveld lopen
