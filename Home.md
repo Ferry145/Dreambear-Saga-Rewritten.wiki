@@ -43,8 +43,8 @@ Dreambear heeft goede tijden gekend en wij geloven zelfs na al die jaren dat Dre
 7. Veel plezier met het ontdekken van het spel!
 
 # **FAQ**
-> Kan ik het spel in mijn browser spelen?
+> Kan ik het spel in mijn browser spelen? >
 Nee. Momenteel wordt er wel gewerkt aan browserondersteuning met het nieuwe HTML5 dat in de toekomst de vervanger wordt voor Adobe Flash Player.
 
-> Werkt het spel op een Mac?
+> Werkt het spel op een Mac? >
 Nee. Helaas zijn we ook niet van plan om het spel voor Mac te ontwikkelen.
